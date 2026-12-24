@@ -1,0 +1,9 @@
+body { margin: 0; background: #fff; color: #161616; font: 15px/1.6 "Plus Jakarta Sans", system-ui, -apple-system, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 28px 20px 60px; }
+.back { display: inline-block; font-size: 13px; font-weight: 700; color: #161616; margin-bottom: 18px; }
+h1 { font-size: 28px; letter-spacing: -.5px; margin: 0; }
+.date { color: #777; font-size: 13px; margin: 4px 0 22px; }
+h2 { font-size: 17px; margin: 26px 0 6px; }
+p, li { color: #333; }
+a { color: #161616; text-underline-offset: 3px; }
+.foot { margin-top: 34px; font-size: 13px; }

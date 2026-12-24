@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+  <meta name="theme-color" content="#F3EFE6" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Pop Up</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone" id="phone">
+    <div id="map"></div>
+
+    <!-- Bottom sheet: list / event / saved. Drag the top to peek, half or full screen. -->
+    <section class="sheet" id="sheet" data-snap="peek">
+      <div class="sheet-top" id="sheetTop">
+        <div class="handle"></div>
+        <div id="sheetHeader"></div>
+      </div>
+      <div class="sheet-scroll" id="sheetScroll"></div>
+    </section>
+
+    <!-- Full-screen pages -->
+    <section class="page" id="locPage"></section>
+    <section class="page" id="postPage"></section>
+    <section class="page" id="profilePage"></section>
+
+    <!-- Compact liquid-glass nav -->
+    <nav class="nav glass" id="nav">
+      <button data-tab="map" class="on" aria-label="Map"></button>
+      <button data-tab="saved" aria-label="Saved"></button>
+      <button data-tab="post" class="post" aria-label="Post an event"></button>
+      <button data-tab="profile" aria-label="Profile"></button>
+    </nav>
+  </div>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="config.js"></script>
+  <script src="data.js"></script>
+  <script src="icons.js"></script>
+  <script src="events.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
